@@ -73,8 +73,6 @@ All commercial, professional, institutional, and organizational use is strictly 
 
 Synora is **not open-source software**. Public access to its source code does not grant permission to use, modify, redistribute, or commercially exploit it.
 
-See [LICENSE](LICENSE) for the full terms and conditions.
-
 ---
 
 *Developed with care for individuals who need a simpler way to enrich product catalogs.*
